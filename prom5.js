@@ -4,4 +4,4 @@ function reordenar(oracion){
         .map(palabra => palabra.toUpperCase())
         .sort();
 }
-console.log(reordenar("idweb laboratorio"));
+console.log(reordenar("percy esta chambeando"));
